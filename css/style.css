@@ -451,6 +451,27 @@ footer {
     height: 2px;
     background: #00ff00;
 }
+.socials {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 4px;
+}
+
+.socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .2s;
+}
+
+.socials a:hover {
+    transform: scale(1.15);
+}
+
+.socials img {
+    display: block;
+}
 
 /* Адаптив */
 @media (max-width: 900px) {
