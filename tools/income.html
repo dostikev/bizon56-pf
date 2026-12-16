@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор дохода | BIZON_56</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="bg-image bg-image-3"></div>
+
+    <nav>
+        <div class="content">
+            <div class="tl">INCOME_CALC</div>
+            <ul class="links">
+                <li><a href="../index.html">НА ГЛАВНУЮ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section>
+        <h2 style="text-align:center">ЧИСТЫЙ ДОХОД</h2>
+
+        <div class="calculator">
+            <label>Сумма ($):</label>
+            <input type="number" id="amount" value="1000" min="0" step="1">
+
+            <label>Комиссия (%):</label>
+            <input type="number" id="com" value="30" min="0" max="100" step="1">
+
+            <label>Налог (%):</label>
+            <input type="number" id="tax" value="13" min="0" max="100" step="1">
+
+            <button onclick="calculate()">РАССЧИТАТЬ</button>
+
+            <div class="result" id="result">$0</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p class="copyright">© 2026 BIZON_56. Все права защищены.</p>
+            <p class="contacts">
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                <a href="mailto:example@mail.ru">example@mail.ru</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function calculate() {
+            const a = Number(document.getElementById('amount').value);
+            const f = Number(document.getElementById('com').value);
+            const t = Number(document.getElementById('tax').value);
+            if (!a || a < 0) {
+                document.getElementById('result').textContent = 'Введите сумму';
+                return;
+            }
+            const afterCom = a - a * f / 100;
+            const r = afterCom - afterCom * t / 100;
+            document.getElementById('result').textContent = '$' + Math.round(r);
+        }
+    </script>
+</body>
+</html>

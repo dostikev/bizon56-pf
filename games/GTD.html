@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Обзор игры: механики, системы, статистика и ссылка на Roblox.">
+    <title>GTD — Обзор игры | BIZON_56</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="bg-image bg-image-3"></div>
+
+    <nav id="nav">
+        <div class="content">
+            <div class="tl">GAME_TEMPLATE.exe</div>
+            <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="links" id="links">
+                <li><a href="../index.html">НА ГЛАВНУЮ</a></li>
+                <li><a href="#screens">СКРИНШОТЫ</a></li>
+                <li><a href="#description">ОПИСАНИЕ</a></li>
+                <li><a href="#stats">ХАРАКТЕРИСТИКИ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="game-page">
+        <div class="game-container">
+
+            <div class="game-header">
+                <div class="game-icon-large">
+                    <img src="../images/game.png" alt="Иконка игры GTD">
+                </div>
+                <h1>Grimoire Tower Defence</h1>
+            </div>
+
+            <p class="game-lead">
+                Описание
+            </p>
+
+            <section id="screens" class="game-section">
+                <h2>СКРИНШОТЫ</h2>
+                <div class="game-screens-grid">
+                    <figure class="game-screen">
+                        <img src="../images/1.jpg" alt="Инвентарь" loading="lazy">
+                        <figcaption>Инвентарь</figcaption>
+                    </figure>
+                    <figure class="game-screen">
+                        <img src="../images/2.png" alt="Админ панель" loading="lazy">
+                        <figcaption>Админ панель</figcaption>
+                    </figure>
+                    <figure class="game-screen">
+                        <img src="../images/3.png" alt="Геймплей" loading="lazy">
+                        <figcaption>Геймплей</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="description" class="game-section">
+                <h2>ОПИСАНИЕ</h2>
+                <p>
+                    
+                </p>
+            </section>
+
+            <section id="stats" class="game-section">
+                <h2>ХАРАКТЕРИСТИКИ</h2>
+                <div class="game-stats-grid">
+                    <div class="game-stat-item">👥 ??+ визитов</div>
+                    <div class="game-stat-item">⭐ ? / 5 рейтинг</div>
+                    <div class="game-stat-item">⚙️ ? уникальных систем</div>
+                    <div class="game-stat-item">🧩 ? юнитов</div>
+                </div>
+            </section>
+
+            <div class="game-buttons">
+                <a href="https://www.roblox.com" target="_blank" rel="noopener" class="btn btn-large">ИГРАТЬ В ROBLOX</a>
+                <a href="../index.html" class="btn">← НАЗАД К ПОРТФОЛИО</a>
+            </div>
+
+            <div class="term">&gt; статус сборки: pre-alpha • последнее обновление: 2026</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p class="copyright">© 2026 BIZON_56. Все права защищены.</p>
+            <p class="contacts">
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                <a href="mailto:example@mail.ru">example@mail.ru</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const links = document.getElementById('links');
+        burger.addEventListener('click', () => {
+            const open = links.classList.toggle('open');
+            burger.setAttribute('aria-expanded', open);
+        });
+        links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            links.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+        }));
+    </script>
+</body>
+</html>

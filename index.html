@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Roblox-разработчика BIZON_56: Luau-скрипты, Discord-боты, игры.">
+    <title>Bizon_56 | Roblox Dev</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav id="nav">
+    <div class="content">
+        <div class="tl">BIZON_56</div>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="links" id="links">
+            <li><a href="#home">ГЛАВНАЯ</a></li>
+            <li><a href="#about">ОБО МНЕ</a></li>
+            <li><a href="#projects">ИГРЫ</a></li>
+            <li><a href="#tools">ИНСТРУМЕНТЫ</a></li>
+            <li><a href="#contact">КОНТАКТЫ</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section id="home">
+    <h1>ПРИВЕТ, Я BIZON_56</h1>
+    <p>СКРИПТЕР • LUAu • DISCORD_BOT</p>
+
+    <div class="stats">
+        <div class="item"><span class="numb">3</span><span>ИГРЫ</span></div>
+        <div class="item"><span class="numb">10</span><span>ПРОЕКТОВ</span></div>
+        <div class="item"><span class="numb">2</span><span>КОМАНДЫ</span></div>
+    </div>
+
+    <a href="https://www.roblox.com" target="_blank" rel="noopener" class="btn">ROBLOX ПРОФИЛЬ</a>
+    <div class="term">&gt; система: активен</div>
+</section>
+
+<section id="about">
+    <h2>ОБО МНЕ</h2>
+    <p>
+        Меня зовут Илья, и уже более трёх лет я занимаюсь разработкой игр на платформе Roblox.
+        Начинал с простых скриптов для собственных проектов, а сегодня пишу полноценные игровые
+        механики на Luau: систему инвентаря, боевые системы, экономику и сохранение прогресса.
+        Отдельно развиваю направление Discord-ботов — автоматизация серверов, модерация,
+        интеграция с игровыми API. Мне важно писать читаемый и оптимизированный код, документировать
+        модули и тестировать механику до релиза. В работе ценю обратную связь: прототип → тест →
+        доработка. Открыт к заказам и совместным проектам.
+    </p>
+    <div style="margin-top:20px">
+        <a href="https://luau.org/" target="_blank" rel="noopener" class="btn">LUAu</a>
+        <a href="https://roblox.fandom.com/ru/wiki/Roblox_Studio" target="_blank" rel="noopener" class="btn">ROBLOX STUDIO</a>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>ИГРЫ</h2>
+    <div class="grid">
+        <a href="games/GTD.html" class="card">
+            <div class="card-text">
+                <h3>Grimoire Tower Defence</h3>
+                <p>Tower Defence игры в Roblox по одноименному аниме</p>
+                <div class="link">▶ ПОДРОБНЕЕ</div>
+            </div>
+            <div class="icon">
+                <img src="images/game.png" alt="Игра GTD">
+            </div>
+        </a>
+    </div>
+</section>
+
+<section id="tools">
+    <h2>ИНСТРУМЕНТЫ</h2>
+    <div class="grid">
+        <a href="tools/income.html" class="card">
+            <div class="card-text">
+                <h3>КАЛЬКУЛЯТОР ДОХОДА</h3>
+                <p>Рассчитать прибыль</p>
+                <div class="link">&gt; ОТКРЫТЬ</div>
+            </div>
+            <div class="icon">
+                <img src="images/calc.png" alt="Калькулятор">
+            </div>
+        </a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>КОНТАКТЫ</h2>
+
+    <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required minlength="2">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="5" placeholder="Опишите задачу..." required minlength="10"></textarea>
+
+        <button type="submit" class="btn">ОТПРАВИТЬ</button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+
+    <div style="text-align:center">
+        <a href="https://www.discord.com" target="_blank" rel="noopener" class="btn">DISCORD</a>
+        <a href="mailto:example@mail.ru" class="btn">EMAIL</a>
+        <a href="https://t.me/" target="_blank" rel="noopener" class="btn">TELEGRAM</a>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <p class="copyright">© 2026 BIZON_56. Все права защищены.</p>
+        <p class="contacts">
+            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+            <a href="mailto:example@mail.ru">example@mail.ru</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+    // Бургер
+    const burger = document.getElementById('burger');
+    const links = document.getElementById('links');
+    burger.addEventListener('click', () => {
+        const open = links.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        links.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Форма
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const message = form.message.value.trim();
+
+        if (name.length < 2) {
+            status.textContent = 'Введите имя (минимум 2 символа).';
+            status.className = 'form-status error';
+            return;
+        }
+        const emailOk = email.includes('@') && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!emailOk) {
+            status.textContent = 'Введите корректный email (должен содержать @).';
+            status.className = 'form-status error';
+            return;
+        }
+        if (message.length < 10) {
+            status.textContent = 'Сообщение слишком короткое (минимум 10 символов).';
+            status.className = 'form-status error';
+            return;
+        }
+        status.textContent = 'Спасибо! Сообщение отправлено.';
+        status.className = 'form-status success';
+        form.reset();
+    });
+</script>
+</body>
+</html>
